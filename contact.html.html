@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title><title>Contact Me | Nur Amira Sarina</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #fff5f7;
+            color: #4a3b40;
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 20px 5%;
+            text-align: center;
+            border-bottom: 1px solid #f8bbd0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .brand {
+            font-family: 'Georgia', serif;
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #d81b60;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #6d595f;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 14px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+        nav a:hover, nav a.active {
+            background-color: #fce4ec;
+            color: #d81b60;
+        }
+        .container {
+            flex: 1;
+            max-width: 750px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+        .section-header h1 {
+            font-family: 'Georgia', serif;
+            font-size: 2.3rem;
+            color: #d81b60;
+            font-weight: normal;
+        }
+        .section-header p {
+            color: #7d666d;
+        }
+        .social-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+        .social-item {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            text-decoration: none;
+            border: 1px solid #f8bbd0;
+            box-shadow: 0 5px 15px rgba(216, 27, 96, 0.05);
+            transition: 0.3s;
+        }
+        .social-item:hover {
+            background-color: #fce4ec;
+            transform: translateY(-3px);
+        }
+        .social-item span {
+            display: block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #ec407a;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        .social-item strong {
+            color: #3a2a2f;
+            font-size: 0.95rem;
+            word-break: break-all;
+        }
+        .message-card {
+            background-color: #ffffff;
+            padding: 35px;
+            border-radius: 18px;
+            border: 1px solid #f8bbd0;
+            box-shadow: 0 8px 25px rgba(216, 27, 96, 0.06);
+        }
+        .message-card h2 {
+            font-family: 'Georgia', serif;
+            color: #c2185b;
+            font-weight: normal;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .input-group {
+            margin-bottom: 16px;
+        }
+        .input-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+            color: #6d595f;
+        }
+        .input-group input, .input-group textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #f48fb1;
+            background-color: #fff9fa;
+            color: #4a3b40;
+            font-size: 0.95rem;
+        }
+        .input-group input:focus, .input-group textarea:focus {
+            outline: none;
+            border-color: #d81b60;
+            background-color: #ffffff;
+        }
+        .btn-send {
+            width: 100%;
+            padding: 13px;
+            background-color: #ec407a;
+            color: #ffffff;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn-send:hover {
+            background-color: #d81b60;
+        }
+        footer {
+            background-color: #ffffff;
+            text-align: center;
+            padding: 18px;
+            color: #8e787f;
+            font-size: 0.88rem;
+            border-top: 1px solid #f8bbd0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand">Nur Amira Sarina</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="section-header">
+            <h1>Contact Me</h1>
+            <p>Let's stay connected! Reach me through my socials or send a note below</p>
+        </div>
+
+        <div class="social-cards">
+            <a href="https://www.instagram.com/lm__jw/?hl=en" target="_blank" class="social-item">
+                <span>Instagram</span>
+                <strong>@lm__jw</strong>
+            </a>
+
+            <a href="https://www.tiktok.com/@jaeyongjf?is_from_webapp=1&sender_device=pc" target="_blank" class="social-item">
+                <span>TikTok</span>
+                <strong>@jaeyongjf</strong>
+            </a>
+
+            <a href="mailto:mirakimsyantik@gmail.com" class="social-item">
+                <span>Email</span>
+                <strong>mirakimsyantik@gmail.com</strong>
+            </a>
+        </div>
+
+        <div class="message-card">
+            <h2>Send a Direct Message</h2>
+            <form onsubmit="alert('Thank you! Your message has been sent to Mira.'); return false;">
+                <div class="input-group">
+                    <label for="sender-name">Your Name</label>
+                    <input type="text" id="sender-name" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label for="sender-email">Your Email</label>
+                    <input type="email" id="sender-email" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label for="sender-msg">Message</label>
+                    <textarea id="sender-msg" rows="4" placeholder="Write something nice..." required></textarea>
+                </div>
+                <button type="submit" class="btn-send">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Nur Amira Sarina | Personal Website
+    </footer></title>
+</head>
+<body>
+
+</body>
+</html>
